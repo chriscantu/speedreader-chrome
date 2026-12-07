@@ -66,3 +66,5 @@ its Bash perms that path. Coordinator (not subagents) does commit/push/PR.
 - Pragmatic TDD: test-first for non-trivial logic; tests alongside for simple code.
 - Before declaring work done, run the project's lint, typecheck, and tests.
 - Commits are small and imperative-mood. See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+@STANDARDS.md
